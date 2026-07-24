@@ -1,0 +1,56 @@
+create table bank_branch
+(
+branch_id varchar2(5),
+branch_name varchar2(10),
+branch_address varchar2(20),
+branch_city varchar2(10),
+branch_state varchar2(10),
+branch_open_date date
+);
+
+insert into bank_branch
+(branch_id,branch_name,branch_address,branch_city,branch_state,branch_open_date)
+values
+('B001','BOI','Jagnath road','rajkot','gujarat','22-mar-2015');
+
+insert into bank_branch
+(branch_id,branch_name,branch_address,branch_city,branch_state,branch_open_date)
+values
+('B002','SBI','boriwali road','mumbai','maharashtra','12-jan-2000');
+
+insert into bank_branch
+(branch_id,branch_name,branch_address,branch_city,branch_state,branch_open_date)
+values
+('B003','HDFC','agra road','agra','U.P','04-feb-1998');
+
+insert into bank_branch
+(branch_id,branch_name,branch_address,branch_city,branch_state,branch_open_date)
+values
+('B004','DenaBank','cgroad','ahmedabad','Gujarat','20-sep-2012');
+
+insert into bank_branch
+(branch_id,branch_name,branch_address,branch_city,branch_state,branch_open_date)
+values
+('B005','ICICI','majavdi road','junagadh','Gujarat','07-may-2011');
+
+4 = select branch_id from bank_branch;
+
+5 = select branch_id,branch_address from bank_branch;
+
+6 = select branch_name,branch_address,branch_city from bank_branch;
+
+7 = select branch_city,branch_state,branch_open_date from bank_branch;
+
+8 = select*from bank_branch order by branch_id;
+
+ 
+
+
+
+
+
+
+
+
+
+
