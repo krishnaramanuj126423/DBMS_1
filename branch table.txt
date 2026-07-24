@@ -1,0 +1,55 @@
+create table branch
+(bname varchar2(15),
+city varchar2(15)
+);
+
+insert into branch
+(bname,city)
+values
+('vrce','nagpur');
+
+
+insert into branch
+(bname,city)
+values
+('ajni','nagpur');
+
+insert into branch
+(bname,city)
+values
+('karolbagh','delhi');
+
+insert into branch
+(bname,city)
+values
+('chandi','delhi');
+
+insert into branch
+(bname,city)
+values
+('dharampeth','nagpur');
+
+insert into branch
+(bname,city)
+values
+('m g road','banglore');
+
+insert into branch
+(bname,city)
+values
+('andheri','bombay');
+
+insert into branch
+(bname,city)
+values
+('virar','bombay');
+
+insert into branch
+(bname,city)
+values
+('nehru palace','delhi');
+
+insert into branch
+(bname,city)
+values
+('powal','bombay');

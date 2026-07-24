@@ -1,0 +1,52 @@
+create table customer_7125
+(
+ cust_no number(4) primary key,
+first_name varchar2(20),
+last_name varchar2(20),
+address varchar2(20),
+city varchar2(8),
+state varchar2(20),
+pin number(6),
+b_date date,
+status char(1) check(status='v' or status='i' or status='a')
+);
+
+insert into customer_7125
+values
+(1003,'raj','bahadur','shanti villa','udp','karnataka',576101,'1-aug-70','v');
+
+insert into customer_7125
+values
+(1004,'felix','simon','m-j-56','pjm','goa',403002,'9-jun-71','a');
+
+insert into customer_7125
+values
+(1005,'rajan','kutty','a1 traders','knr','kerala',670001,'9-jun-71','a');
+
+insert into customer_7125
+values
+(1006,'shilpa','pai','12/4b','mng','karnataka',574154,'11-dec-70','i');
+
+insert into customer_7125
+values
+(1007,'bosco','rakshit','r.k.plaza','bng','karnataka',576201,'1-jan-71','a');
+
+3 = select*from customer_7125;
+
+4 = select*from customer_7125 where state='karnataka';
+
+5 = delete from customer_7125 where pin=576201;
+
+6 = update customer_7125 set pin=476001 where cust_no=1004;
+
+7 = update customer_7125 set address='kavi muddanna marg',pin=576104 where cust_no=1003;
+
+8 = delete from customer_7125 where state='karnataka';
+
+9= select*from customer_7125 where status='i';
+
+10=
+ 
+11= select*from customer_7125 order by state asc;
+
+11= 
