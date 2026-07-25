@@ -1,0 +1,55 @@
+create table customers
+(cname varchar2(15),
+city varchar2(15)
+);
+
+insert into customers
+(cname,city)
+values
+('anil','calcutta');
+
+
+insert into customers
+(cname,city)
+values
+('sunil','delhi');
+
+insert into customers
+(cname,city)
+values
+('mehul','baroda');
+
+insert into customers
+(cname,city)
+values
+('mandar','patna');
+
+insert into customers
+(cname,city)
+values
+('madhuri','nagpur');
+
+insert into customers
+(cname,city)
+values
+('pramod','nagpur');
+
+insert into customers
+(cname,city)
+values
+('sandip','surat');
+insert into customers
+(cname,city)
+values
+('shivani','bombay');
+
+insert into customers
+(cname,city)
+values
+('kranti','bombay');
+
+insert into customers
+(cname,city)
+values
+('naren','bombay');
+
