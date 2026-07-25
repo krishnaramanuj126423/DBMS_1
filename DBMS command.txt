@@ -1,0 +1,34 @@
+create table "table name"
+(
+
+);
+
+
+for create a column name in table,
+insert into "table name " 
+
+
+for display table in SQL,  
+command is =  select*from "table name";
+
+
+for add details in table, 
+command is = 
+	insert into "table name"
+	(details like roll no ,name and ETC )
+	values 
+	(insert details that you add in table);
+
+
+for display any specific type like "those who students who come from WANKANER and ETC. details" 
+command is  = select*from "table name"
+	      where city = 'WANKANER'; 
+
+
+for delete only data 
+command is = truncate table "table name"; 
+	
+
+for delete full table 
+command is = drop table "table name"
+
