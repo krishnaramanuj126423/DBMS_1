@@ -1,0 +1,32 @@
+create table deposit
+(
+a_no number(3),
+cname varchar2(10),
+bname varchar2(20),
+amount number(4),
+d_date date
+);
+
+insert into deposit
+values
+(101,'anil','andheri',7000,'01-jan-06');
+
+insert into deposit
+values
+(102,'sunil','virar',5000,'15-jul-06');
+
+insert into deposit
+values
+(103,'jay','villeparle',6500,'12-mar-06');
+
+insert into deposit
+values
+(104,'vijay','andheri',8000,'17-sep-06');
+
+insert into deposit
+values
+(105,'keyur','dadar',7500,'19-nov-06');
+
+insert into deposit
+values
+(106,'mayur','borivali',5500,'21-dec-06');
