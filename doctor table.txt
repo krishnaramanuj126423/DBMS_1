@@ -1,0 +1,81 @@
+create table student_92400527125
+(
+rollno number(12) primary key,
+name varchar2(20),
+course varchar2(10),
+sem number(1),
+dob date,
+ssc number(5,2),
+hsc number(5,2),
+city varchar2(10)
+);
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7125,'krihna','bca',2,'27-feb-2007',87,99,'wankaner');
+
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7132,'yuvraj','bca',2,'03-mar-2005',75,60,'gondal');
+
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7024,'devdeep','bba',2,'07-mar-2006',81,90,'wankaner');
+
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7100,'tirth','bca',2,'29-aug-2006',87,99,'morbi');
+
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7079,'parimal','bca',2,'22-sep-2006',80,94,'rajkot');
+
+truncate table student_92400527125;
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7100,'tirth','bca',2,'29-aug-2006',87.25,99.15,'morbi');
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7125,'krihna','bca',2,'27-feb-2007',87.27,98.92,'wankaner');
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7079,'parimal','bca',2,'22-sep-2006',80.35,94.25,'rajkot');
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7024,'devdeep','bba',2,'07-mar-2006',81.35,90.84,'wankaner');
+
+insert into student_92400527125
+(rollno,name,course,sem,dob,ssc,hsc,city)
+values 
+(7133,'yuvraj','mba',4,'03-mar-2005',75.65,60.15,'gondal');
+
+select*from student_92400527125;
+
+select * from student_92400527125 where hsc>90; 
+
+select * from student_92400527125 where course = 'bba';
+
+select * from student_92400527125 where sem = 2
+and course = 'bca';
+
+select * from student_92400527125 where  course = 'bca' and ssc80 or hsc>80;
+
+
+
