@@ -1,0 +1,43 @@
+create table employee
+(
+emp_no number(3),
+emp_name varchar2(15),
+emp_sal number(4),
+emp_comm number(4),
+dept_no number(2)
+);
+
+insert into employee
+(emp_no,emp_name,emp_sal,dept_no)
+values
+(101,'smith',800,20);
+
+insert into employee
+(emp_no,emp_name,emp_sal,emp_comm,dept_no)
+values
+(102,'snehal',1600,300,25);
+
+insert into employee
+(emp_no,emp_name,emp_sal,emp_comm,dept_no)
+values
+(103,'adama',1100,0,20);
+
+insert into employee
+(emp_no,emp_name,emp_sal,dept_no)
+values
+(104,'aman',3000,15);
+
+insert into employee
+(emp_no,emp_name,emp_sal,emp_comm,dept_no)
+values
+(105,'anita',5000,5000,10);
+
+insert into employee
+(emp_no,emp_name,emp_sal,emp_comm,dept_no)
+values
+(106,'sneha',2450,2450,10);
+
+insert into employee
+(emp_no,emp_name,emp_sal,dept_no)
+values
+(107,'anamika',2975,30);
