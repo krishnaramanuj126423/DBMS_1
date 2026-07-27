@@ -1,0 +1,97 @@
+create table employee_7125
+(
+emp_no varchar2(3),
+emp_name varchar2(15),
+emp_street varchar2(20),
+emp_city varchar2(15)
+);
+
+insert into employee_7125
+values 
+('e1','riya','ring road-11','rajkot');
+
+insert into employee_7125
+values 
+('e2','shital','cg road-02','ahmedabad');
+
+insert into employee_7125
+values 
+('e3','harshid','boriwali-05','jamnager');
+
+insert into employee_7125
+values 
+('e4','janak','hj road-16','pune');
+
+insert into employee_7125
+values 
+('e5','naman','mira nager-20','mumbai');
+
+
+3= select emp_no from employee_7125;
+
+4= select emp_name from employee_7125;
+
+5=  select emp_street from employee_7125; 
+
+6=  select emp_city from employee_7125;
+
+7=  select emp_no,emp_name from employee_7125;
+
+8=  select emp_street,emp_city from employee_7125;
+
+9=  select*from employee_7125;
+
+10= select*from employee_7125 where emp_street='mira nager-20'; 
+
+11= select*from employee_7125 where emp_city='Rajkot';
+
+12= select emp_name from employee_7125 where emp_city='Ahmedabad';
+
+13= select*from employee_7125 where emp_no='e2';
+
+14= update employee_7125 set emp_no='e1' where emp_city='Rajkot';
+
+15= update employee_7125 set emp_no='e2' where emp_street='mira nager-20';
+
+16= update employee_7125 set emp_no='e3' where emp_name='Shital';
+
+18= update employee_7125 set emp_no='e4' where emp_name='janak';
+
+19= update employee_7125 set emp_no='e5' where emp_city='Jamnagar';
+
+20= update employee_7125 set emp_city='mandvi' where emp_name='janak';
+
+21= alter table employee_7125 add state varchar2(10);
+
+22= alter table employee_7125 add ph_no number(10);
+
+23=  alter table employee_7125 add salary number(5);
+
+24= update employee_7125 set salary=2000 where emp_name='Riya';
+
+25=  update employee_7125 set salary=5000 where emp_no='e2';
+
+26= update employee_7125 set salary=52000 where emp_no='e3';
+
+27= update employee_7125 set salary=89000 where emp_street='mira nager-20';
+
+28= update employee_7125 set salary=1500 where emp_no='e4';
+
+30= update employee_7125 set emp_city='banglor' where salary>60000;
+
+31= create table emp_detail
+as(select*from employee_7125);
+
+32= rename emp_detail to emp_7125;
+
+33= delete from emp_7125 where salary>60000;
+
+34= alter table emp_7125 drop column ph_no;
+
+37= select*from emp_7125 order by emp_name;
+
+38= select*from emp_7125 order by emp_city;
+
+39= select*from emp_7125 order by salary;
+
+40= drop table emp_7125;
