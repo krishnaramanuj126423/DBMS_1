@@ -1,0 +1,33 @@
+Q1.
+ans = select bname,amount from deposit;
+
+Q2.
+ans = desc borrow;
+      desc deposit;
+
+Q3.
+ans = select*from deposit;
+
+Q4.
+ans = select*from borrow;
+
+Q5.
+ans = select*from customers;
+
+Q6.
+ans = select*from branch;
+
+Q7.
+ans = select Actno , amount from deposit;
+
+Q8.
+ans = select name,amount from deposit where amount > 4000;
+
+Q9.
+ans = select name from deposit where adate>'01-dec-96';
+
+Q10.
+ans =  select name from customers where city=Bombay;
+
+
+
