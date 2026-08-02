@@ -1,0 +1,37 @@
+create table item_master
+(
+id varchar2(3),
+name varchar2(15),
+type varchar2(15),
+price number(5),
+quality varchar2(10),
+item_pack_date date
+);
+
+insert into item_master
+(id,name,type,price,quality,item_pack_date)
+values
+('I1','dairymilk','chocalate',500,'good','12-aug-2000');
+
+insert into item_master
+(id,name,type,price,quality,item_pack_date)
+values
+('I2','kajukatri','mithai',1000,'very good','15-jan-2016');
+
+insert into item_master
+(id,name,type,price,quality,item_pack_date)
+value
+('I3','pizza','fastfood',350,'average','20-feb-2015');
+
+insert into item_master
+(id,name,type,price,quality,item_pack_date)
+values
+('I4','orangejuice','juice',50,'best','05-feb-2016');
+
+insert into item_master
+(id,name,type,price,quality,item_pack_date)
+values
+('I5','vanilla_cake','bakery item',2000,'good','01-jan-2016');
+
+
+
