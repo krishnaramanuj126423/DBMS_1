@@ -1,0 +1,31 @@
+create table job
+(
+job_id varchar2(15),
+job_name varchar2(30),
+min_sal number(5),
+max_sal number(6)
+);
+
+insert into job
+values
+('it_prog','programmer',4000,10000);
+
+insert into job
+values
+('mk_mgr','marketing manager',9000,15000);
+
+insert into job
+values
+('fi_mgr','finance manager',8200,12000);
+
+insert into job
+values
+('fi_acc','account',4200,9000);
+
+insert into job
+values
+('lec','lecturer',6000,17000);
+
+insert into job
+values
+('comp_op','computer operator',1500,3000);
