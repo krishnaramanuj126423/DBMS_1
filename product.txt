@@ -1,0 +1,57 @@
+create table product
+(
+s_id number(3) references supplier(s_id),
+product_name varchar2(15),
+product_price number(5),
+product_date date
+);
+
+insert into product
+values
+(1,'cudburry',500,'01-jan-2013'); 
+
+insert into product
+values
+(2,'dairy milk',05,'25-jan-2015');
+
+insert into product
+values
+(3,'perk',10,'24-jan-2015');
+
+insert into product
+values
+(4,'fivestar',20,'26-jan-2015');
+
+insert into product
+values
+(5,'manch',15,'15-mar-2019');
+
+insert into product
+values
+(6,'snakers',25,'27-jan-2015');
+
+insert into product
+values
+(7,'red valvet',70,'18-dec-2018');
+
+
+4= select*from supplier where salary>50000;
+
+5= select*from product where product_date='25-jan-2015';
+
+6= select supplier_name,city from supplier where salary=1500;
+
+7= select product_price from product where product_name in('cudburry','kajukatri','perk','fivestar');
+
+8= select product_name from product where product_name='cudburry'or product_name='manch'; 
+
+9= select supplier_name,address from supplier where city in('rajkot','pune','mumbai','amritsar') or supplier_name like'a%';
+
+10= select*from product where s_id >5; 
+
+11= select product_price from product where product_price between 15 and 25;
+
+12= select product_name from product where length(product_name)=4;
+ 
+
+
