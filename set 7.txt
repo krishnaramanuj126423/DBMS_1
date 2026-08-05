@@ -1,0 +1,17 @@
+2= select a_no,amount from deposit where d_date between 01-jan-2006 and 25-aug-2006;
+
+3= select job_name from job where min_sai>4000;
+
+4= select emp_name as nameofemployee,emp_sal from employee where dept_no=20;
+
+5= select emp_no,emp_name,dept_no from employee where dept_no in(10,20);
+
+6= select emp_name from employee where emp_name like'a%';
+
+7= select emp_name from employee where emp_name like'__a%';
+
+8= select emp_name from employee where emp_name like'a_a%';
+
+9=   select emp_name from employee where emp_name like'ani__%';
+
+10= select*from deposit order by cname;
