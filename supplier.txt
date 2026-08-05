@@ -1,0 +1,48 @@
+create table supplier
+(
+s_id number(3)primary key,
+supplier_name varchar2(20),
+address varchar2(30),
+contact_no number(10),
+city varchar2(15),
+state  varchar2(10),
+salary number(6)
+);
+
+insert into supplier
+values
+(1,'sandip','puja park',8989878548,'ahmedabad','gujarat',50000);
+
+
+insert into supplier
+values
+(2,'abhishek','raiya',8141430811,'rajkot','gujarat',80000);
+
+insert into supplier
+values
+(3,'jay','kalpvan',9426482870,'gondal','gujarat',45000);
+
+
+insert into supplier
+values
+(4,'smeet','panchayat nagar',9456925521,'mumbai','maharastra',40000);
+
+
+insert into supplier
+values
+(5,'amit','nandbhumi colony',8988562210,'delhi','delhi',35000);
+
+
+insert into supplier
+values
+(6,'ravi','shyamal colony',9099564545,'banaras','u.p.',10000);
+
+
+insert into supplier
+values
+(7,'priya','jamnagar road',7885984251,'junagadh','gujarat',5000);
+
+
+
+
+
